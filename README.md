@@ -6,6 +6,7 @@
   <img alt="PCB: KiCad" src="https://img.shields.io/badge/PCB-KiCad-informational">
   <img alt="Status: v1.0, known footprint issue" src="https://img.shields.io/badge/status-v1.0%20(footprint%20issue)-orange">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
+  <a href="https://discord.gg/M7bQbTjmQw"><img alt="Join TechnikWeber on Discord" src="https://img.shields.io/badge/Discord-TechnikWeber-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 A custom STM32G071CBT6 board that carries an ILI9341 SPI TFT display on its back, with
